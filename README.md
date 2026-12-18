@@ -6,10 +6,14 @@
 
 *A hands-on guide to the full research lifecycle: literature review → experiments → writing (conference / journal papers & patents).*
 
+[![Validate Guide](https://github.com/WonderfulClaire/research-training-guide/actions/workflows/validate.yml/badge.svg)](https://github.com/WonderfulClaire/research-training-guide/actions/workflows/validate.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
 [![Language](https://img.shields.io/badge/lang-中文-red.svg)](#)
 [![Made for researchers](https://img.shields.io/badge/made%20for-researchers-blue.svg)](#)
+
+
+<img src="assets/research-workflow.svg" alt="Research Training Guide workflow: Literature, Experiments, Papers, and Patents &amp; Agents" width="100%" />
 
 </div>
 
