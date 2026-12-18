@@ -1,0 +1,17 @@
+name: Errata / Methodology Suggestion (勘误与补充)
+description: Report a typo, broken link, outdated template, or suggest a methodology improvement
+labels: ["documentation"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Affected chapter or file (涉及章节/文件)
+      placeholder: "e.g. docs/09-llm-agent-experiments.md"
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Details & suggested fix (具体问题与修改建议)
+    validations:
+      required: true
